@@ -4,7 +4,12 @@
 		<title>MCopulos.com Blog</title>
 		<description>Yep</description>
 		<link>http://www.mcopulos.com</link>
-	
+		<item>
+			<title>Hello, World!</title>
+			<description>Hi and hello! Welcome to my very basic blog. Hopefully I will fill out more of this as time goes on.</description>
+			<pubDate> Sun, 11 Dec 2026 17:51:00 EST</pubDate>
+			<guid>2</guid>
+		</item>
 		<item>
 			<title>First Post</title>
 			<description>test test test testicular torsion</description>
